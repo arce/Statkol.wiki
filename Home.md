@@ -1,4 +1,4 @@
-Welcome to the DklBaseGraphics wiki!
+Welcome to the Statköl wiki!
 
 ## Examples
 
